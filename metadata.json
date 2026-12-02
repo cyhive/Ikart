@@ -1,0 +1,6 @@
+{
+  "name": "Ikart Optical Billing",
+  "description": "Optical eyewear billing, prescription management, lab order tracking, and inventory software for Ikart.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
